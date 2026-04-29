@@ -1,5 +1,15 @@
 <!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# このプロジェクトについて
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
+Claude Code を使った Next.js 学習用プロジェクトです。
+
+## AIへの指示
+
+- コード内のコメント、マークダウンファイル、ドキュメントなど、人間が読む成果物はすべて**日本語**で記述すること
+- コード識別子（変数名・関数名・型名など）は英語のままで構わない
+
+## Next.js に関する注意
+
+このプロジェクトのNext.jsバージョンはトレーニングデータと異なる破壊的変更を含む可能性があります。
+コードを書く前に `node_modules/next/dist/docs/` 内の関連ガイドを参照し、非推奨の警告に従うこと。
 <!-- END:nextjs-agent-rules -->
